@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Game Shade Blocker</string>
+    <string name="accessibility_desc">Blocks status bar touch gestures and auto-collapses the notification shade during games.</string>
+</resources>
